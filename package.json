@@ -1,8 +1,12 @@
 {
   "name": "click-tracker",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
-  "description": "Click tracker for an authorised internal security-awareness test (Vercel + Supabase). Records who opened a link and when; no login page and no credential capture.",
+  "description": "Click tracker for an authorised internal security-awareness test. Records who opened a link and when; no login page and no credential capture. Runs as a Node server (Render) or a Vercel function; stores clicks in Supabase.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
   "engines": {
     "node": ">=18"
   }
